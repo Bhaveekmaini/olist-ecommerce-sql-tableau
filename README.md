@@ -4,8 +4,6 @@ SQL and Tableau analysis of 99k Brazilian e-commerce orders
 
 **Live dashboard:** [https://public.tableau.com/app/profile/bhaveek.maini6958/viz/OlistE-commerceSalesandDeliveryAnalysis/OlistE-commerceSalesandDeliveryAnalysis](https://public.tableau.com/app/profile/bhaveek.maini6958/viz/OlistE-commerceSalesandDeliveryAnalysis/OlistE-commerceSalesandDeliveryAnalysis?publish=yes)
 
-![Dashboard](dashboard.png)
-
 ## Business question
 Where does the business make its money, and does late delivery hurt customer satisfaction?
 
